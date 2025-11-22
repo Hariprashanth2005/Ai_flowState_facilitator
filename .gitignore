@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.pyc
+__pycache__/
+*.egg-info/
+package-lock.json
+# Keep package-lock.json but ignore if you prefer
+# Uncomment the line above if you don't want to commit package-lock.json files
+

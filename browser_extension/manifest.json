@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "FlowState AI - Focus Blocker",
+  "version": "1.0.0",
+  "description": "Block distracting websites and stay focused",
+  "permissions": [
+    "webRequest",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
+

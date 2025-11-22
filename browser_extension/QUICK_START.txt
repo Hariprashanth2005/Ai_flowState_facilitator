@@ -1,0 +1,22 @@
+QUICK START - Chrome Extension Installation
+============================================
+
+1. Open Chrome
+2. Go to: chrome://extensions/
+3. Enable "Developer mode" (top-right toggle)
+4. Click "Load unpacked"
+5. Select this folder: browser_extension
+6. Done! Extension is now active.
+
+TEST IT:
+- Try visiting youtube.com
+- You should see "Stay Focused!" page
+
+REQUIREMENTS:
+- Backend must be running on http://localhost:5000
+- Extension will send events to backend automatically
+
+BLOCKED SITES:
+- youtube.com, instagram.com, whatsapp.com, facebook.com
+- twitter.com, reddit.com, tiktok.com
+
